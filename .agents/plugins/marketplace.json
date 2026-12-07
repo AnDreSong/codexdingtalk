@@ -1,0 +1,20 @@
+{
+  "name": "codex-channels-local",
+  "interface": {
+    "displayName": "Codex Channels"
+  },
+  "plugins": [
+    {
+      "name": "codex-channels",
+      "source": {
+        "source": "local",
+        "path": "./plugins/channels"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

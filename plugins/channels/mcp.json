@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "codex_channels": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/dist/mcp.mjs"],
+      "cwd": "."
+    }
+  }
+}

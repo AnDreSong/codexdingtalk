@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Channels</title>
+<style>
+:root{color-scheme:light dark;font:14px system-ui,sans-serif}body{margin:0;padding:16px;color:CanvasText;background:Canvas}
+header,.status,.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between}
+h1{font-size:21px;margin:0}h2{font-size:16px;margin:0}p{overflow-wrap:anywhere}
+section{border:1px solid color-mix(in srgb,CanvasText 24%,transparent);border-radius:12px;padding:14px;margin-top:12px}
+form{display:grid;gap:10px;margin:14px 0}label{display:grid;gap:5px}input,button{font:inherit;padding:7px 9px;border:1px solid color-mix(in srgb,CanvasText 35%,transparent);border-radius:6px;color:inherit;background:Canvas}
+button{cursor:pointer}button:disabled{opacity:.48;cursor:default}code{user-select:all;overflow-wrap:anywhere}
+.status{justify-content:space-between}.notice{margin:8px 0;min-height:1.1em}[hidden]{display:none!important}
+</style>
+<header><h1>Channels</h1><button id="refresh" type="button">刷新</button></header>
+<p class="notice" id="notice" role="status">正在连接本地配置服务…</p>
+<main id="channels"></main>
+<template id="channel">
+  <section>
+    <div class="status"><h2></h2><span class="connection"></span></div>
+    <form autocomplete="off">
+      <label class="identity"><span></span><input name="appId" required maxlength="200"></label>
+      <label>App Secret<input name="secret" type="password" autocomplete="new-password" maxlength="200"></label>
+      <label class="robot">Robot Code（可选）<input name="robotCode" maxlength="200"></label>
+      <label>默认仓库绝对路径<input name="workspace" required placeholder="/path/to/repo" maxlength="1500"></label>
+      <div class="actions"><button type="submit">验证并保存</button><button type="button" data-action="test">测试凭证</button></div>
+    </form>
+    <p class="owner"></p>
+    <p class="claim" hidden>请在机器人私聊发送 <code></code>，然后点「刷新」。验证码五分钟内有效。</p>
+    <div class="actions">
+      <button data-action="pair">绑定本人</button>
+      <button data-action="confirm" hidden>确认身份并启用</button>
+      <button data-action="enable">启用</button>
+      <button data-action="disable">停用</button>
+    </div>
+  </section>
+</template>
+<script type="module">/* bundled script */</script>
+</html>

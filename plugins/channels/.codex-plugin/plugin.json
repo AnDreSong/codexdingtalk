@@ -1,0 +1,14 @@
+{
+  "name": "codex-channels",
+  "version": "1.0.0",
+  "description": "Configure personal DingTalk and Feishu bots for Codex.",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Channels",
+    "shortDescription": "Configure DingTalk and Feishu bots",
+    "defaultPrompt": [
+      "Open the Channels settings panel."
+    ]
+  },
+  "requires_local_executor": true
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "codex_channels": {
+      "command": "node",
+      "args": ["./dist/mcp.mjs"],
+      "cwd": "."
+    }
+  }
+}
